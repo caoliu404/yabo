@@ -1,4 +1,4 @@
-<img width="1902" height="864" alt="image" src="https://github.com/user-attachments/assets/e1af0165-8502-4584-bc41-66a9f01bca77" /># yabo
+# yabo
 亚博体育的综合娱乐平台，亚博娱乐，亚博博彩，亚博棋牌
 
 包含电脑，移动端，管理后台，不包含api接口。
@@ -20,7 +20,10 @@ api接口费用：12%。
 
 电脑端：
 
+<img width="1902" height="864" alt="image" src="https://github.com/user-attachments/assets/e1af0165-8502-4584-bc41-66a9f01bca77" />
 
+后台：
 
+<img width="1889" height="854" alt="image" src="https://github.com/user-attachments/assets/e4140d33-0c11-483a-959d-a95f66c8c985" />
 
 
